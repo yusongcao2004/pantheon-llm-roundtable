@@ -1,5 +1,7 @@
 # Pantheon
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 A theatre of LLMs. You ask a question in a Telegram group; several models discuss it across a few rounds, then one neutral voice sums up where they agreed and where they didn't.
 
 Pantheon runs GPT, DeepSeek, Doubao, and Gemini as separate participants in the same chat. Instead of asking one model and trusting its answer, you get a short structured debate and a synthesis that is explicit about disagreement.
